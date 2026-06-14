@@ -1,2 +1,2 @@
 # Cybersecurity-Learning-Path
-A History of my Cybersecurity-Learning-Path
+Documentation and labs for my cybersecurity learning path.
